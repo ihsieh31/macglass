@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>Mac</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Mac">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/icons/icon-180.png">
+<link rel="icon" href="/icons/icon-180.png">
+<link rel="stylesheet" href="/css/app.css">
+<script type="module" src="/js/main.js"></script>
+</head>
+<body>
+<div id="safe"></div>
+<canvas id="stage"></canvas>
+
+<main id="connect" data-tone="dark">
+  <button id="tile" aria-label="Mac" tabindex="-1"></button>
+  <h1 id="name">Mac</h1>
+  <button id="status" tabindex="-1"><i class="spinner"></i><span id="status-text">正在連線</span></button>
+  <p id="hint" role="status"></p>
+</main>
+
+<div id="toast" role="status"></div>
+<div id="scrim"></div>
+
+<div id="dock" data-tone="light">
+  <button id="orb" aria-label="控制面板" tabindex="-1"></button>
+  <section id="panel" aria-label="控制面板">
+    <header>
+      <div>
+        <p id="quality" data-level="good"><i></i><span id="quality-text">已連線</span></p>
+        <p id="details"></p>
+      </div>
+      <button id="end">中斷連線</button>
+    </header>
+    <div id="actions"></div>
+    <h2>顯示大小</h2>
+    <div class="segments" data-key="density" role="group" aria-label="顯示大小">
+      <button data-value="0.85">較大</button><button data-value="1">標準</button><button data-value="1.25">更多空間</button>
+    </div>
+    <h2>中斷連線後</h2>
+    <div class="segments" data-key="endAction" role="group" aria-label="中斷連線後">
+      <button data-value="displaySleep">關螢幕</button><button data-value="systemSleep">睡眠</button><button data-value="stayOn">不變</button>
+    </div>
+    <button id="substitute" class="row" role="switch" aria-checked="true">
+      <span>用 ⌥ 代替 ⌘<small>⌥Tab 切換 App，⌥空白鍵開 Spotlight</small></span><i class="switch"></i>
+    </button>
+    <button id="paste" class="row"></button>
+  </section>
+</div>
+</body>
+</html>
